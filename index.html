@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scratch Reveal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Scratch Reveal</h1>
+      <p class="subtitle">Move your mouse (or finger) over the circle to reveal the image</p>
+    </header>
+
+    <div id="canvas-container">
+      <!-- D3 SVG will be injected here -->
+    </div>
+
+    <div id="controls">
+      <button id="btn-rescratch" class="btn">🔄 Rescratch</button>
+      <button id="btn-next" class="btn btn-primary">Next Image →</button>
+    </div>
+
+    <div id="progress-bar-wrap">
+      <div id="progress-bar"></div>
+      <span id="progress-label">0%</span>
+    </div>
+
+    <div id="complete-overlay" class="hidden">
+      <div class="complete-card">
+        <div class="complete-emoji">🎉</div>
+        <p>Image revealed!</p>
+        <button id="btn-complete-next" class="btn btn-primary">Next Image →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- D3 v7 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <!-- Main app -->
+  <script src="js/images.js"></script>
+  <script src="js/scratch.js"></script>
+</body>
+</html>

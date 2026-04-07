@@ -337,6 +337,11 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("theme-select").addEventListener("change", (e) => {
+      IMAGES = IMAGE_GROUPS[e.target.value];
+      usedIndices = [];
+      loadNext();
+    });
     document.getElementById("btn-rescratch").addEventListener("click", () => {
       if (currentImageIdx >= 0) initScratch(currentImageIdx);
     });
